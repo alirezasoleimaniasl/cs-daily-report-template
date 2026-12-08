@@ -53,18 +53,28 @@
 
 ---
 
-### سه‌شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### سه‌شنبه (17-09-1405)
+- **ساعت کاری امروز:** 01:00
+- **رضایت امروز:** [60]٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [خیر]
 
 **جلسات:**
+بدون جلسه
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+#### 📋 تسک  [1] : Frontend: Demonstrate HTML
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/36|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://lnkd.in/p/eP2WHE8R |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/Alireza93solei/status/2130391768780951703 |
+
+</div>
 
 **گزارش توصیفی:**
-
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+انجام تسک 1 frontend
 
 <br>
 
@@ -161,7 +171,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 00:00 از 15 ساعت |
-| **رضایت کلی** | [0]% |
+| **مجموع ساعات این هفته** | 01:00 از 15 ساعت |
+| **رضایت کلی** | [60]% |
 
 </div>
