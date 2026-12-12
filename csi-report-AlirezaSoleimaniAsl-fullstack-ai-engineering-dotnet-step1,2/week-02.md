@@ -154,7 +154,7 @@
 
 </div>
 
-#### 📋 استادی آیتم Genral AI [2] : Study Mode session
+#### 📋استپ 2 - استادی آیتم Genral AI [2] : Study Mode session
 
 <div dir="rtl">
 
