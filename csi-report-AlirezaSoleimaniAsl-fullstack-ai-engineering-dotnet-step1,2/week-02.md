@@ -61,7 +61,7 @@
 **جلسات:**
 بدون جلسه
 
-#### 📋 تسک  [1] : Frontend: Demonstrate HTML
+#### 📋استپ 1 - استادی آیتم  :Frontend [1]: Demonstrate HTML document structure, semantic elements, headings, links, lists, forms, and accessible content organization
 
 <div dir="rtl">
 
@@ -88,7 +88,7 @@
 **جلسات:**
 بدون جلسه
 
-#### 📋 تسک [9] : Create an AI Foundations Pack
+#### 📋 استپ 1 - تسک [9] : Create an AI Foundations Pack
 
 <div dir="rtl">
 
@@ -115,7 +115,7 @@
 **جلسات:**
 بدون جلسه
 
-#### 📋 تسک [10] : Start Your Own Project (Part A)
+#### 📋 استپ 1 - تسک [10] : Start Your Own Project (Part A)
 
 <div dir="rtl">
 
@@ -142,7 +142,7 @@
 **جلسات:**
 بدون جلسه
 
-#### 📋 Genral AI [1] : How I use LLMs
+#### 📋 استپ 2 - استادی آیتم  Genral AI [1] : How I use LLMs
 
 <div dir="rtl">
 
@@ -154,7 +154,7 @@
 
 </div>
 
-#### 📋 Genral AI [2] : Study Mode session
+#### 📋 استادی آیتم Genral AI [2] : Study Mode session
 
 <div dir="rtl">
 
