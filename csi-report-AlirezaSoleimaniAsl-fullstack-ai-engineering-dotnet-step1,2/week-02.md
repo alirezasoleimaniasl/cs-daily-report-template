@@ -167,24 +167,48 @@
 </div>
 
 **گزارش توصیفی:**
-انجام Genral AI شماره 1 و 2
+انجام استادی آیتم Genral AI شماره 1 و 2
 
 <br>
 
 ---
 
-### شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### شنبه (21-09-1405)
+- **ساعت کاری امروز:** 05:30
+- **رضایت امروز:** [80]٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [خیر]
 
 **جلسات:**
+بدون جلسه
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+#### 📋  استپ 2 - استادی آیتم General AI  : Build a source-grounded notebook, configure its sources and instructions, use cited chat, and verify important claims against the original material[3]
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/51|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eE9AWitU|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/Alireza93solei/status/2131759097200648671 |
+
+</div>
+
+
+
+#### 📋 استپ 2 - استادی آیتم  General AI  : Run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks[4]
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/52|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eMPtgZcP|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/Alireza93solei/status/2131783364155682989|
+
+</div>
 
 **گزارش توصیفی:**
-
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+انجام استادی آیتم از بخش General AI، شماره 3 و 4
 
 <br>
 
@@ -213,7 +237,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 08:00 از 15 ساعت |
-| **رضایت کلی** | [68.75]% |
+| **مجموع ساعات این هفته** | 13:30 از 15 ساعت |
+| **رضایت کلی** | [74.37]% |
 
 </div>
