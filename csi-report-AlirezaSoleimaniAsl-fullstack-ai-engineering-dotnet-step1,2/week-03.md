@@ -61,6 +61,18 @@
 **جلسات:**
 جلسه همیاری
 
+#### 📋 جلسه فنی 
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/61|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/eYFyrZrb|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | |
+
+</div>
+
 **گزارش توصیفی:**
 شرکت در جلسه همیاری فنی
 مطالعه استادی آیتم شماره 8 -  C# Language: Chapter 4: Generics
