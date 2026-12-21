@@ -61,7 +61,7 @@
 **جلسات:**
 جلسه همیاری
 
-#### 📋 جلسه فنی 
+#### 📋 تسک 11 : 1. Toward the end of your step, and before your online presentation, attend a technical session with one of your track’s technical mentors and receive their feedback
 
 <div dir="rtl">
 
@@ -74,7 +74,7 @@
 </div>
 
 **گزارش توصیفی:**
-شرکت در جلسه همیاری فنی
+شرکت در جلسه همیاری فنی - تسک شماره 11
 مطالعه استادی آیتم شماره 8 -  C# Language: Chapter 4: Generics
 <br>
 
