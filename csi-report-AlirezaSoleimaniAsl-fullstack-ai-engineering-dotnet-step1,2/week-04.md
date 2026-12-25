@@ -109,19 +109,100 @@
 
 ---
 
-### جمعه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### جمعه (04-10-1405)
+- **ساعت کاری امروز:** 07:00
+- **رضایت امروز:** [100]٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [خیر]
 
 **جلسات:**
+بدون جلسه
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+#### 📋  استپ 2 - استادی آیتم [8] : C# book, chapter 4 : Generics
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/101 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/dd2T5zmu|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/Alireza93solei/status/2136545698833408059|
+
+</div>
+
+#### 📋 استپ 2 - استادی آیتم [9] : Constraints on type parameters (C# Programming Guide)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/100|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/dj5gG6Jw|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/Alireza93solei/status/2136545165535760851|
+
+</div>
+
+#### 📋 استپ 2 - استادی آیتم [10] : Differences Between C++ Templates and C# Generics (C# Programming Guide)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/99|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/daeFyrTa|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/Alireza93solei/status/2136544252041502840|
+
+</div>
+
+
+#### 📋 استپ 2 - تسک [8] : Project: Create a simple library system to store and manage different types of library items
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/102|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/dYB8NrYx|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/Alireza93solei/status/2136546632753676388|
+
+</div>
+
+
+#### 📋 استپ 2 - تسک [9] : Produce a Source-Grounded Feature Brief
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/103|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/dr32KQpF|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/Alireza93solei/status/2136547508369465724|
+
+</div>
+
+
+#### 📋 استپ 2 - تسک  [12] : Hold your live presentation on LinkedIn
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/98 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://x.com/Alireza93solei/status/2136543058493837508|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://lnkd.in/p/dYX2Enuv|
+
+</div>
+
 
 **گزارش توصیفی:**
+* استادی آیتم استپ 2
+	* استادی آیتم شماره 8: C# book, chapter 4 : Generics
+	* استادی آیتم شماره 9: Constraints on type parameters (C# Programming Guide)
+	* استادی آیتم شماره 10: Differences Between C++ Templates and C# Generics (C# Programming Guide)
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
-
+* تسک استپ 2
+	* تسک شماره 8: Project: Create a simple library system to store and manage different types of library items
+	* تسک شماره 9: Produce a Source-Grounded Feature Brief
+	* تسک شماره 12: Hold your live presentation on LinkedIn
 <br>
 
 ---
@@ -166,7 +247,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 05:00 از 15 ساعت |
-| **رضایت کلی** | [75]% |
+| **مجموع ساعات این هفته** | 12:00 از 15 ساعت |
+| **رضایت کلی** | [87.5]% |
 
 </div>
