@@ -12,7 +12,7 @@
 | **نام کارآموز**           | علیرضا سلیمانی        |
 | **نام کوردیناتور**        | خانم پروانه بیگلو  |
 | **شماره استپ**            | استپ 3    |
-| **لینک سند استپ**         | [لینک را اینجا قرار دهید] |
+| **لینک سند استپ**         | https://github.com/alirezasoleimaniasl/cs-daily-report-template/tree/main/csi-report-AlirezaSoleimaniAsl-fullstack-ai-engineering-dotnet-step3 |
 | **ساعت توافقی هفتگی**     | 15 ساعت         |
 | **قول استپ (ددلاین)**     | 05-10-1405        |
 
