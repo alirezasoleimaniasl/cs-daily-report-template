@@ -52,18 +52,28 @@
 
 ---
 
-### سه‌شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### سه‌شنبه (08-10-1405)
+- **ساعت کاری امروز:** 03:00
+- **رضایت امروز:** [80]٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [ خیر]
 
 **جلسات:**
+جلسه مبانی ارتباطات ویدیو 7(تسک شماره 8)
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+#### 📋 تسک  [8] : As part of the **Mentor Training** path, watch the **seventh** of the eight videos in the **Communication Training** course
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/134 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://lnkd.in/p/dHA_WVT7|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/Alireza93solei/status/2138007861947232487|
+
+</div>
 
 **گزارش توصیفی:**
-
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+انجام تسک شماره 8
 
 <br>
 
@@ -160,7 +170,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 02:00 از 15 ساعت |
-| **رضایت کلی** | [70]% |
+| **مجموع ساعات این هفته** | 05:00 از 15 ساعت |
+| **رضایت کلی** | [75]% |
 
 </div>
